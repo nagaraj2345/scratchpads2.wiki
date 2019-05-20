@@ -1,6 +1,7 @@
-Install Docker and Docker Compose (Centos 7)
+# ****Install Docker and Docker Compose (Centos 7)****
 Ben Scott edited this page on Sep 19, 2018 · 5 revisions
 Install Docker & Docker Compose - Centos 7
+
 Step 1 — Install Docker
 Install needed packages:
 
